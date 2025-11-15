@@ -1,0 +1,24 @@
+{
+    "expansion": false,
+    "google_play_key": null,
+    "google_play_salt": null,
+    "heap_size": "4",
+    "icon_name": "Mita's Playhouse",
+    "include_pil": false,
+    "include_sqlite": false,
+    "layout": null,
+    "name": "Mita's Playhouse",
+    "numeric_version": 1,
+    "orientation": "sensorLandscape",
+    "package": "com.mitaplayhouse",
+    "permissions": [
+        "VIBRATE",
+        "INTERNET"
+    ],
+    "source": false,
+    "store": "none",
+    "update_always": true,
+    "update_icons": true,
+    "update_keystores": true,
+    "version": "1.0"
+}
